@@ -25,6 +25,8 @@ This application features a user-friendly interface built on top of the powerful
 
 * Automatically launch at Windows startup and will minimize to the system tray for background operation.
 
+* Can check and update YT-DLP.exe
+
 ## 🚧 Upcoming Features
 Here are some features that will be added in future updates:
 
