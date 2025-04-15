@@ -45,6 +45,10 @@ _In the future, you’ll be able to choose your preferred language for videos th
 `C:\Users\YourName\config.ini` This will soon change — both files will be moved to a dedicated folder:
 `C:\Users\YourName\AppData\Roaming\AutoDL`
 
-**Feel free to explore, contribute, or just use the tool as it is. Thanks for stopping by!**
+
+***
+
 
 Let me know if you’d like to see other features added in the future — feel free to share your suggestions!
+
+**Feel free to explore, contribute, or just use the tool as it is. Thanks for stopping by!**
