@@ -11,7 +11,7 @@ This application features a user-friendly interface built on top of the powerful
 ## ✅ Current Features
 * Add YouTube channels or individual video links to a download list
 
-* Choose output format: Video (.mp4 or .webm) or Audio
+* Choose output format: Video and Audio in `.mp4` or `.webm`
 
 * Set the number of latest videos to download
 
