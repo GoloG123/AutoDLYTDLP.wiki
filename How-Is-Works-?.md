@@ -1,9 +1,16 @@
 ### Step-by-step guide to using the application
+***
 
 ### ⚠️ Important Requirements
 **You must have YT-DLP.exe downloaded and available on your system.**
 
 **FFmpeg must be in the same folder as yt-dlp.exe for the application to function correctly.**
+
+* Link for FFmpeg : [https://www.ffmpeg.org/download.html](https://www.ffmpeg.org/download.html)
+
+* Link for YT-DLP : [https://github.com/yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
+
+***
 
 ## 1. Add a YouTube Channel
 Click on the "+" button to add a new YouTube channel.
