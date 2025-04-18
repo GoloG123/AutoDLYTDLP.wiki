@@ -23,9 +23,13 @@ This application features a user-friendly interface built on top of the powerful
 
 * Save and manage a list of your subscriptions
 
+* Editing channels in the list after they’ve been added
+
 * Automatically launch at Windows startup and will minimize to the system tray for background operation.
 
 * Can check and update YT-DLP.exe
+
+* Check self-update
 
 ## 🚧 Upcoming Features
 Here are some features that will be added in future updates:
@@ -36,14 +40,7 @@ _In the future, you’ll be able to choose your preferred language for videos th
 
 * Sorting options for the subscription list
 
-* Editing channels in the list after they’ve been added
-
 * Improved UI translations and a proper language selector for the entire app interface
-
-* Currently, the database file (data.txt) and the configuration file (config.ini) are stored in the user's home directory:
-`C:\Users\YourName\data.txt`
-`C:\Users\YourName\config.ini` This will soon change — both files will be moved to a dedicated folder:
-`C:\Users\YourName\AppData\Roaming\AutoDL`
 
 
 ***
